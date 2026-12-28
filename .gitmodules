@@ -2,9 +2,37 @@
 	path = .registry
 	url = https://github.com/josiahparry/josiahparry.r-universe.dev
 	branch = HEAD
+[submodule "anime"]
+	path = anime
+	url = https://github.com/josiahparry/anime
+	subdir = r
+[submodule "biobabe"]
+	path = biobabe
+	url = https://github.com/josiahparry/biobabe
+[submodule "chime"]
+	path = chime
+	url = https://github.com/josiahparry/chime
+[submodule "doorbell"]
+	path = doorbell
+	url = https://github.com/josiahparry/doorbell
+[submodule "extrachecks"]
+	path = extrachecks
+	url = https://github.com/josiahparry/extrachecks
+[submodule "fastumap"]
+	path = fastumap
+	url = https://github.com/josiahparry/fastumap
+[submodule "geoarrowrs"]
+	path = geoarrowrs
+	url = https://github.com/josiahparry/geoarrowrs
+[submodule "geohash"]
+	path = geohash
+	url = https://github.com/josiahparry/geohash
 [submodule "rsgeo"]
 	path = rsgeo
 	url = https://github.com/josiahparry/rsgeo
+[submodule "s7x"]
+	path = s7x
+	url = https://github.com/josiahparry/s7x
 [submodule "sdf"]
 	path = sdf
 	url = https://github.com/josiahparry/sdf
@@ -14,9 +42,12 @@
 [submodule "spdgp"]
 	path = spdgp
 	url = https://github.com/josiahparry/spdgp
-[submodule "trendyy"]
-	path = trendyy
-	url = https://github.com/josiahparry/trendyy
+[submodule "sysreqs"]
+	path = sysreqs
+	url = https://github.com/josiahparry/r-sysreqs
+[submodule "torchgnn"]
+	path = torchgnn
+	url = https://github.com/josiahparry/torchgnn
 [submodule "uwu"]
 	path = uwu
 	url = https://github.com/josiahparry/uwu
